@@ -1,0 +1,19 @@
+{
+  "name": "bookshop",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/telemetry": "^1.5.3",
+    "@sap/cds": "^9",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "@sap/eslint-plugin-cds": "^4",
+    "eslint": "^9"
+  },
+  "scripts": {
+    "start": "bookshop/node_modules/.bin/cds-serve"
+  },
+  "private": true
+}
